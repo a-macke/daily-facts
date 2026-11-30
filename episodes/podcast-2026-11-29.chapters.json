@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+  },
+  {
+   "startTime": 30.12,
+   "title": "World: Spain and Europe",
+   "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+  },
+  {
+   "startTime": 136.06,
+   "title": "World: Iran, the Gulf and Yemen",
+   "url": "https://www.iranintl.com/en/202611296557"
+  },
+  {
+   "startTime": 218.7,
+   "title": "World: Israel and Gaza",
+   "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+  },
+  {
+   "startTime": 308.95,
+   "title": "World: Ukraine and Russia",
+   "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea"
+  },
+  {
+   "startTime": 341.12,
+   "title": "World: Pakistan and Africa",
+   "url": "https://apnews.com/article/pakistan-shooting-gunmen-killed-coal-miners-balochistan-00d5f209ae1b649b95c8976f35f86dba"
+  },
+  {
+   "startTime": 369.68,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.mychesco.com/a/news/government/chester-county-alone-among-philly-suburbs-weighs-tax-hike/"
+  },
+  {
+   "startTime": 461.51,
+   "title": "AI and technology",
+   "url": "https://www.afp.com/en/chips-china-espionage-nvidia-boss-face-scrutiny-us-congress"
+  },
+  {
+   "startTime": 531.39,
+   "title": "For your business",
+   "url": "https://finance.yahoo.com/energy/articles/opec-agrees-principle-keep-oil-110724481.html"
+  },
+  {
+   "startTime": 579.21,
+   "title": "Outro",
+   "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+  }
+ ]
+}
