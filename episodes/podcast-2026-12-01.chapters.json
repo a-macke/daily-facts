@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.straitstimes.com/world/middle-east/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources"
+  },
+  {
+   "startTime": 27.47,
+   "title": "World: Yemen, Iran and the Gulf",
+   "url": "https://www.straitstimes.com/world/middle-east/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources"
+  },
+  {
+   "startTime": 123.12,
+   "title": "World: Israel, Lebanon and the West Bank",
+   "url": "https://www.reuters.com/5f374b32b07b/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/"
+  },
+  {
+   "startTime": 219.08,
+   "title": "World: Ukraine, Russia and Europe",
+   "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/"
+  },
+  {
+   "startTime": 309.43,
+   "title": "World: Asia",
+   "url": "https://english.news.cn/20261202/c086cc4aac0b416a85ac074900d2b6e6/c.html"
+  },
+  {
+   "startTime": 337.85,
+   "title": "United States",
+   "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
+  },
+  {
+   "startTime": 380.92,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.mychesco.com/a/news/traffic/route-724-closure-could-snarl-chester-county-travel-for-weeks/"
+  },
+  {
+   "startTime": 486.99,
+   "title": "AI and technology",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+  },
+  {
+   "startTime": 569.63,
+   "title": "For your business",
+   "url": "https://www.newsquawk.com/headlines/us-crude-wrap-wti-f7-settles-usd-401-higher-at-usd-8641bbl"
+  },
+  {
+   "startTime": 591.14,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
