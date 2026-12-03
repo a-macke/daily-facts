@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+  },
+  {
+   "startTime": 26.64,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+  },
+  {
+   "startTime": 115.31,
+   "title": "World: Iran and the Gulf",
+   "url": "https://www2.irna.ir/en/news/86338521/"
+  },
+  {
+   "startTime": 185.15,
+   "title": "World: Asia and the Pacific",
+   "url": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan"
+  },
+  {
+   "startTime": 237.41,
+   "title": "United States",
+   "url": "https://ocponj.gov/stafford-township-double-homicide-barnegat-township-police-officer-murder-under-investigation/"
+  },
+  {
+   "startTime": 337.58,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.septa.org/news/media-wawa-repairs/"
+  },
+  {
+   "startTime": 395.11,
+   "title": "AI and technology",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+   "startTime": 433.68,
+   "title": "Second Amendment cases",
+   "url": "https://apnews.com/live/supreme-court-assault-weapons-ban-arguments-updates"
+  },
+  {
+   "startTime": 531.05,
+   "title": "For your business",
+   "url": "https://www.phillyvoice.com/advertising-tax-bill-withdrawn-philadelphia-city-council/"
+  },
+  {
+   "startTime": 573.54,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
