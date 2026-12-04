@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.kyivpost.com/post/91931"
+  },
+  {
+   "startTime": 24.14,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.kyivpost.com/post/91931"
+  },
+  {
+   "startTime": 98.83,
+   "title": "World: Middle East",
+   "url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d"
+  },
+  {
+   "startTime": 201.0,
+   "title": "World: Africa and Asia",
+   "url": "https://news.un.org/en/story/2026/12/1168923"
+  },
+  {
+   "startTime": 263.51,
+   "title": "United States",
+   "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
+  },
+  {
+   "startTime": 286.9,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.inquirer.com/politics/philadelphia/city-council-chester-incinerator-final-vote-20261203.html"
+  },
+  {
+   "startTime": 362.75,
+   "title": "AI and technology",
+   "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+  },
+  {
+   "startTime": 457.07,
+   "title": "Second Amendment cases",
+   "url": "https://www.opb.org/article/2026/12/03/oregon-supreme-court-upholds-most-of-measure-114/"
+  },
+  {
+   "startTime": 541.83,
+   "title": "For your business",
+   "url": "https://www.investing.com/news/stock-market-news/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs-5065209"
+  },
+  {
+   "startTime": 587.73,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
