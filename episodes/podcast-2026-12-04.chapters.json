@@ -1,0 +1,50 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/"
+  },
+  {
+   "startTime": 25.84,
+   "title": "World: Ukraine and Russia",
+   "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/"
+  },
+  {
+   "startTime": 145.73,
+   "title": "World: Middle East",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/04/iran-s-irgc-says-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz"
+  },
+  {
+   "startTime": 228.82,
+   "title": "World: Asia and Africa",
+   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+  },
+  {
+   "startTime": 285.25,
+   "title": "United States",
+   "url": "https://www.bls.gov/news.release/empsit.htm"
+  },
+  {
+   "startTime": 352.01,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.nbcphiladelphia.com/news/local/oxford-police-department-dismantle-chester-county-regional-take-over-pennsylvania/4507112/"
+  },
+  {
+   "startTime": 437.24,
+   "title": "AI and technology",
+   "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+  },
+  {
+   "startTime": 540.71,
+   "title": "For your business",
+   "url": "https://nam.org/manufacturers-outlook-survey-reveals-widespread-cost-pressures/"
+  },
+  {
+   "startTime": 583.31,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
