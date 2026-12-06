@@ -1,0 +1,60 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/05/fort-hood-shooter-nidal-hasan-execution-live-updates--live/93059279007/"
+  },
+  {
+   "startTime": 22.69,
+   "title": "United States: Fort Hood execution",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/05/fort-hood-shooter-nidal-hasan-execution-live-updates--live/93059279007/"
+  },
+  {
+   "startTime": 88.09,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+  },
+  {
+   "startTime": 146.34,
+   "title": "World: Middle East",
+   "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
+  },
+  {
+   "startTime": 231.46,
+   "title": "World: Asia",
+   "url": "https://english.news.cn/20261205/ddb82c68062a4b21b5f62ab1e44cacf3/c.html"
+  },
+  {
+   "startTime": 300.82,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.nbcphiladelphia.com/news/local/chester-co-farmer-gets-prison-after-forcing-immigrant-teens-to-work/4507415/"
+  },
+  {
+   "startTime": 369.3,
+   "title": "AI and technology",
+   "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+  },
+  {
+   "startTime": 421.0,
+   "title": "Second Amendment cases",
+   "url": "https://www.firearmspolicy.org/fpc-takes-illinois-rifle-and-magazine-bans-back-to-supreme-court"
+  },
+  {
+   "startTime": 477.0,
+   "title": "For your business",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs"
+  },
+  {
+   "startTime": 520.45,
+   "title": "Other news",
+   "url": "https://www.usatoday.com/story/news/health/2026/12/04/what-to-know-covid-strain-pj21-perijove-surging-across-us/93086051007/"
+  },
+  {
+   "startTime": 560.79,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
