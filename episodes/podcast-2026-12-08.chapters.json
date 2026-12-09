@@ -1,0 +1,60 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261208-930-114994"
+  },
+  {
+   "startTime": 27.34,
+   "title": "World: Germany",
+   "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261208-930-114994"
+  },
+  {
+   "startTime": 82.38,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+  },
+  {
+   "startTime": 129.78,
+   "title": "World: Middle East",
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
+  },
+  {
+   "startTime": 182.59,
+   "title": "World: Pakistan and Afghanistan",
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+  },
+  {
+   "startTime": 218.27,
+   "title": "United States",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+  },
+  {
+   "startTime": 322.7,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.cbsnews.com/philadelphia/news/ntsb-septa-fire-silverliner-regional-rail-car/"
+  },
+  {
+   "startTime": 408.27,
+   "title": "Second Amendment cases",
+   "url": "https://firearmslaw.duke.edu/2026/12/en-banc-us-court-of-appeals-for-the-ninth-circuit-upholds-californias-open-carry-ban"
+  },
+  {
+   "startTime": 461.67,
+   "title": "AI and technology",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+  },
+  {
+   "startTime": 526.43,
+   "title": "For your business",
+   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+  },
+  {
+   "startTime": 578.93,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
