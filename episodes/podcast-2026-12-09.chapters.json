@@ -1,0 +1,60 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+  },
+  {
+   "startTime": 25.67,
+   "title": "World: Middle East",
+   "url": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/"
+  },
+  {
+   "startTime": 119.23,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/"
+  },
+  {
+   "startTime": 181.7,
+   "title": "World: Asia",
+   "url": "https://en.yna.co.kr/view/AEN20261209009251315"
+  },
+  {
+   "startTime": 211.54,
+   "title": "World: Colombia",
+   "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/"
+  },
+  {
+   "startTime": 242.41,
+   "title": "World: Europe",
+   "url": "https://www.reuters.com/business/aerospace-defense/greenland-seeks-nato-mission-us-yet-give-timeline-new-bases-2026-12-09/"
+  },
+  {
+   "startTime": 295.86,
+   "title": "United States",
+   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+  },
+  {
+   "startTime": 410.77,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.senatormuth.com/sd44_2026psfig/"
+  },
+  {
+   "startTime": 472.96,
+   "title": "AI and technology",
+   "url": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings"
+  },
+  {
+   "startTime": 527.44,
+   "title": "For your business",
+   "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+  },
+  {
+   "startTime": 598.62,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
