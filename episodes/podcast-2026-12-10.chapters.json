@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://asia.nikkei.com/politics/eisenkot-wins-vote-for-israel-s-prime-minister-unseating-netanyahu"
+  },
+  {
+   "startTime": 28.52,
+   "title": "World: Middle East",
+   "url": "https://asia.nikkei.com/politics/eisenkot-wins-vote-for-israel-s-prime-minister-unseating-netanyahu"
+  },
+  {
+   "startTime": 119.85,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+  },
+  {
+   "startTime": 199.14,
+   "title": "United States",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+  },
+  {
+   "startTime": 321.61,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.springford.press/article/spring-city-adopts-data-center-ordinance-aimed-at-protecting-community"
+  },
+  {
+   "startTime": 434.22,
+   "title": "AI and technology",
+   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+  },
+  {
+   "startTime": 524.81,
+   "title": "For your business",
+   "url": "https://www.fox29.com/news/new-laws-pennsylvania-new-jersey-delaware-2027-heres-what-changes"
+  },
+  {
+   "startTime": 583.99,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
