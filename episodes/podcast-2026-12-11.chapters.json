@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+  },
+  {
+   "startTime": 30.07,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+  },
+  {
+   "startTime": 135.01,
+   "title": "World: Middle East",
+   "url": "https://www.cnbctv18.com/world/israel-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-power-20053177.htm"
+  },
+  {
+   "startTime": 200.27,
+   "title": "United States",
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "startTime": 335.36,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://whyy.org/articles/chester-pa-missing-child-body-found-mother-custody/"
+  },
+  {
+   "startTime": 460.3,
+   "title": "AI and technology",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  },
+  {
+   "startTime": 545.41,
+   "title": "For your business",
+   "url": "https://news.bloomberglaw.com/international-trade/us-probes-battery-storage-imports-on-national-security-grounds"
+  },
+  {
+   "startTime": 595.94,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
