@@ -1,0 +1,50 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+  },
+  {
+   "startTime": 29.54,
+   "title": "World: Europe",
+   "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+  },
+  {
+   "startTime": 147.48,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.timesofisrael.com/trump-reportedly-holds-tense-call-with-zelensky-tells-him-to-visit-moscow-for-peace-talks/"
+  },
+  {
+   "startTime": 222.32,
+   "title": "World: Middle East",
+   "url": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/"
+  },
+  {
+   "startTime": 283.38,
+   "title": "United States",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+  },
+  {
+   "startTime": 350.27,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.monvalleyindependent.com/2026/12/12/pennie-deadline-extended-due-to-system-outage/"
+  },
+  {
+   "startTime": 445.0,
+   "title": "AI and technology",
+   "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+  },
+  {
+   "startTime": 519.94,
+   "title": "For your business",
+   "url": "https://www.inquirer.com/wires/ap/g20-trump-is-expected-dine-with-xi-meet-with-erdogan-sign-trade-deal-with-vietnam-20261212.html"
+  },
+  {
+   "startTime": 568.87,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
