@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+  },
+  {
+   "startTime": 29.09,
+   "title": "World: Middle East",
+   "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+  },
+  {
+   "startTime": 130.66,
+   "title": "World: Europe",
+   "url": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+  },
+  {
+   "startTime": 209.71,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says"
+  },
+  {
+   "startTime": 282.81,
+   "title": "World: Americas",
+   "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+  },
+  {
+   "startTime": 336.99,
+   "title": "United States",
+   "url": "https://www.wrtv.com/news/crime/19-year-old-shot-and-killed-inside-foot-locker-store-at-college-mall-in-bloomington/"
+  },
+  {
+   "startTime": 374.6,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.nbcphiladelphia.com/news/local/philadelphia-to-host-2028-democratic-national-convention/4512097/"
+  },
+  {
+   "startTime": 456.1,
+   "title": "AI and technology",
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-calls-congress-move-182535720.html"
+  },
+  {
+   "startTime": 514.96,
+   "title": "For your business",
+   "url": "https://www.devdiscourse.com/article/international/4020556-us-trade-chief-greer-says-vietnam-to-cut-tariffs-on-us-industrial-agricultural-goods-to-zero"
+  },
+  {
+   "startTime": 557.58,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
