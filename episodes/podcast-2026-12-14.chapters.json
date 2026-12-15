@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
+  },
+  {
+   "startTime": 31.35,
+   "title": "World: G20 summit and Russia",
+   "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
+  },
+  {
+   "startTime": 110.1,
+   "title": "World: Middle East",
+   "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/"
+  },
+  {
+   "startTime": 180.72,
+   "title": "World: Asia and the Americas",
+   "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+  },
+  {
+   "startTime": 230.13,
+   "title": "United States",
+   "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+  },
+  {
+   "startTime": 314.15,
+   "title": "Second Amendment cases",
+   "url": "https://firearmslaw.duke.edu/2026/12/scotus-gun-watch-12-14-2026"
+  },
+  {
+   "startTime": 360.05,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.pottsmerc.com/2026/12/14/east-pikeland-township-eyes-500-tax-hike/"
+  },
+  {
+   "startTime": 445.28,
+   "title": "AI and technology",
+   "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+  },
+  {
+   "startTime": 519.82,
+   "title": "For your business",
+   "url": "https://www.reuters.com/world/trump-vietnamese-president-lam-sign-trade-agreement-2026-12-14/"
+  },
+  {
+   "startTime": 580.71,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
