@@ -1,0 +1,50 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+  },
+  {
+   "startTime": 31.15,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+  },
+  {
+   "startTime": 125.46,
+   "title": "World: G20 and China",
+   "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+  },
+  {
+   "startTime": 177.42,
+   "title": "World: Middle East, Africa and beyond",
+   "url": "https://www.marinelink.com/news/lng-tanker-hit-hormuz-iran-reports-two-545066"
+  },
+  {
+   "startTime": 257.79,
+   "title": "United States",
+   "url": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/"
+  },
+  {
+   "startTime": 350.01,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a46087b1bfaf85f00603c0a3ca91787e61100d73.001.1"
+  },
+  {
+   "startTime": 469.74,
+   "title": "AI and technology",
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914"
+  },
+  {
+   "startTime": 546.65,
+   "title": "For your business",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+  },
+  {
+   "startTime": 580.65,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
