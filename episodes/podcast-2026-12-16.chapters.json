@@ -1,0 +1,55 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+  },
+  {
+   "startTime": 30.43,
+   "title": "World: Ukraine and Russia",
+   "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+  },
+  {
+   "startTime": 90.75,
+   "title": "World: Middle East",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+  },
+  {
+   "startTime": 161.92,
+   "title": "World: China, Canada and Europe",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+  },
+  {
+   "startTime": 244.42,
+   "title": "United States",
+   "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230"
+  },
+  {
+   "startTime": 327.12,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://www.beloud.com/news/152811363/Pennsylvania/West-Chester/Despite-public-protest,-Chester-County-raises-taxes-by-4.92-for-2027-in-%24781.17-million-budget"
+  },
+  {
+   "startTime": 432.61,
+   "title": "AI and technology",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+  },
+  {
+   "startTime": 524.13,
+   "title": "Second Amendment cases",
+   "url": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/"
+  },
+  {
+   "startTime": 589.21,
+   "title": "For your business",
+   "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/"
+  },
+  {
+   "startTime": 632.31,
+   "title": "Outro",
+   "url": "https://a-macke.github.io/daily-facts/feed.xml"
+  }
+ ]
+}
