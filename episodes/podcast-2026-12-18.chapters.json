@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+  },
+  {
+   "startTime": 35.38,
+   "title": "World: Ukraine and Europe",
+   "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+  },
+  {
+   "startTime": 100.56,
+   "title": "World: Middle East and Asia",
+   "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/"
+  },
+  {
+   "startTime": 208.47,
+   "title": "United States",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+  },
+  {
+   "startTime": 338.03,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://philadelphianewsroom.com/2026/12/18/septas-new-bus-network-starts-feb-21-with-seven-routes-cut-two-chester-county-go-zones/"
+  },
+  {
+   "startTime": 414.05,
+   "title": "AI and technology",
+   "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/"
+  },
+  {
+   "startTime": 519.04,
+   "title": "For your business",
+   "url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/"
+  },
+  {
+   "startTime": 611.59,
+   "title": "Outro"
+  }
+ ]
+}
