@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-19/romania-blames-russia-for-drone-attacks-against-black-sea-vessels"
+  },
+  {
+   "startTime": 39.08,
+   "title": "World: Middle East",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+  },
+  {
+   "startTime": 125.78,
+   "title": "World: Europe, Asia and the Americas",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-19/romania-blames-russia-for-drone-attacks-against-black-sea-vessels"
+  },
+  {
+   "startTime": 261.37,
+   "title": "United States",
+   "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+  },
+  {
+   "startTime": 390.54,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://x.com/PAStatePolice/status/2134335265938268335"
+  },
+  {
+   "startTime": 455.71,
+   "title": "AI and technology",
+   "url": "https://www.bostonglobe.com/2026/12/19/wires/faa-push-for-ai-in-air-traffic/"
+  },
+  {
+   "startTime": 519.05,
+   "title": "For your business",
+   "url": "https://nam.org/philadelphia-fed-survey-shows-regional-manufacturing-activity-expanding-at-slower-pace/"
+  },
+  {
+   "startTime": 571.56,
+   "title": "Outro"
+  }
+ ]
+}
