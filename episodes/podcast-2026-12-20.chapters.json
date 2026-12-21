@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bostonglobe.com/2026/12/20/nation/senate-approves-surveillance-extension-defense-bill-stalls/"
+  },
+  {
+   "startTime": 35.73,
+   "title": "World: Middle East",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+  },
+  {
+   "startTime": 194.62,
+   "title": "World: Ukraine, South Asia and Africa",
+   "url": "https://www.inquirer.com/wires/ap/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-missiles-20261220.html"
+  },
+  {
+   "startTime": 295.85,
+   "title": "United States",
+   "url": "https://www.bostonglobe.com/2026/12/20/nation/senate-approves-surveillance-extension-defense-bill-stalls/"
+  },
+  {
+   "startTime": 375.2,
+   "title": "Local: Chester County and Southeast PA",
+   "url": "https://6abc.com/post/small-plane-crashes-buckingham-township-bucks-county/20182439/"
+  },
+  {
+   "startTime": 422.75,
+   "title": "AI and technology",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+   "startTime": 537.29,
+   "title": "For your business",
+   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023"
+  },
+  {
+   "startTime": 582.15,
+   "title": "Outro"
+  }
+ ]
+}
