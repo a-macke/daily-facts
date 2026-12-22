@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 40.58,
+   "title": "World: Middle East"
+  },
+  {
+   "startTime": 167.92,
+   "title": "World: Ukraine, Europe and Africa"
+  },
+  {
+   "startTime": 255.61,
+   "title": "United States"
+  },
+  {
+   "startTime": 342.88,
+   "title": "Local: Chester County and Southeast Pennsylvania"
+  },
+  {
+   "startTime": 457.53,
+   "title": "AI and technology"
+  },
+  {
+   "startTime": 574.08,
+   "title": "For your business"
+  },
+  {
+   "startTime": 619.38,
+   "title": "Outro"
+  }
+ ]
+}
