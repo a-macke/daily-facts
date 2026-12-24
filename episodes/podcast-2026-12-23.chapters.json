@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+  },
+  {
+   "startTime": 38.51,
+   "title": "World: Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+  },
+  {
+   "startTime": 94.32,
+   "title": "World: Middle East",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+  },
+  {
+   "startTime": 147.97,
+   "title": "World: Trade, Asia and Europe",
+   "url": "https://www.politico.com/news/2026/12/23/us-china-agree-to-six-month-extension-of-trade-truce-01227067"
+  },
+  {
+   "startTime": 232.52,
+   "title": "United States",
+   "url": "https://www.bostonglobe.com/2026/12/23/nation/trump-farm-bill-ethanol-snap/"
+  },
+  {
+   "startTime": 299.71,
+   "title": "Local: Chester County and Southeast Pennsylvania",
+   "url": "https://www.readingeagle.com/2026/12/23/measles-cases-top-2000-in-pa/"
+  },
+  {
+   "startTime": 418.05,
+   "title": "AI and technology",
+   "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+  },
+  {
+   "startTime": 472.11,
+   "title": "Second Amendment cases",
+   "url": "https://www.washingtonexaminer.com/news/supreme-court/4842892/gun-rights-group-supreme-court-new-york-sensitive-places-law/"
+  },
+  {
+   "startTime": 529.27,
+   "title": "For your business",
+   "url": "https://www.inquirer.com/business/small-business/small-business-ai-prevailing-wage-taxes-20261223.html"
+  },
+  {
+   "startTime": 571.14,
+   "title": "Outro"
+  }
+ ]
+}
