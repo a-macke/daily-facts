@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+  },
+  {
+   "startTime": 32.28,
+   "title": "World: Ukraine and Europe",
+   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+  },
+  {
+   "startTime": 179.73,
+   "title": "World: Middle East",
+   "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/"
+  },
+  {
+   "startTime": 255.46,
+   "title": "World: Asia, Africa, and the Americas",
+   "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
+  },
+  {
+   "startTime": 384.12,
+   "title": "Local: Chester County and Southeast Pennsylvania",
+   "url": "https://www.nbcphiladelphia.com/news/local/hundreds-without-power-as-crews-work-to-restore-service-after-holiday-storm/4517427/"
+  },
+  {
+   "startTime": 471.76,
+   "title": "AI and technology",
+   "url": "https://news.bloomberglaw.com/insurance/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
+  },
+  {
+   "startTime": 556.05,
+   "title": "Business and space",
+   "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+  },
+  {
+   "startTime": 609.03,
+   "title": "Outro"
+  }
+ ]
+}
