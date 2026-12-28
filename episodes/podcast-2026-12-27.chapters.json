@@ -1,0 +1,50 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+  },
+  {
+   "startTime": 33.15,
+   "title": "World: Middle East",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+  },
+  {
+   "startTime": 206.28,
+   "title": "World: Europe",
+   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+  },
+  {
+   "startTime": 249.54,
+   "title": "World: The Americas",
+   "url": "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action"
+  },
+  {
+   "startTime": 300.92,
+   "title": "World: Asia, Africa, and space",
+   "url": "https://www.afp.com/en/bangladesh-cop-killed-hasina-faces-arrest-return"
+  },
+  {
+   "startTime": 376.6,
+   "title": "Local: Chester County and Southeast Pennsylvania",
+   "url": "https://api.weather.gov/alerts/active?zone=PAZ101"
+  },
+  {
+   "startTime": 465.07,
+   "title": "AI and technology",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  {
+   "startTime": 534.09,
+   "title": "For your business",
+   "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b30f5cbe4b03ebf851a497c.html"
+  },
+  {
+   "startTime": 572.54,
+   "title": "Outro",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+  }
+ ]
+}
