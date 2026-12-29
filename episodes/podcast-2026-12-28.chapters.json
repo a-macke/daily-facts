@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991/"
+  },
+  {
+   "startTime": 22.1,
+   "title": "World: Cuba and the Americas",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991/"
+  },
+  {
+   "startTime": 116.39,
+   "title": "World: Ukraine and Finland",
+   "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+  },
+  {
+   "startTime": 173.4,
+   "title": "World: Asia",
+   "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+  },
+  {
+   "startTime": 214.03,
+   "title": "World: Middle East",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-28/palestinian-death-toll-from-israel-hamas-war-has-reached-75-000-gazas-health-ministry-says"
+  },
+  {
+   "startTime": 278.13,
+   "title": "World: Germany and the United States",
+   "url": "https://dpa-international.com/general-news/urn:newsml:dpa.com:20090101:261228-930-210408/"
+  },
+  {
+   "startTime": 311.27,
+   "title": "Local: Chester County and Southeast Pennsylvania",
+   "url": "https://api.weather.gov/alerts/active?area=PA"
+  },
+  {
+   "startTime": 453.75,
+   "title": "AI and technology",
+   "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+  },
+  {
+   "startTime": 527.44,
+   "title": "For your business",
+   "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+  },
+  {
+   "startTime": 580.08,
+   "title": "Outro"
+  }
+ ]
+}
