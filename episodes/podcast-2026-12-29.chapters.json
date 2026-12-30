@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+  },
+  {
+   "startTime": 29.28,
+   "title": "World: Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+  },
+  {
+   "startTime": 129.95,
+   "title": "World: Ukraine and Finland",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+  },
+  {
+   "startTime": 205.93,
+   "title": "World: Middle East",
+   "url": "https://ajot.com/news/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says"
+  },
+  {
+   "startTime": 262.57,
+   "title": "World: Germany and Africa",
+   "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html"
+  },
+  {
+   "startTime": 346.98,
+   "title": "Local: Chester County and Southeast Pennsylvania",
+   "url": "https://api.weather.gov/gridpoints/PHI/36,87/forecast"
+  },
+  {
+   "startTime": 437.64,
+   "title": "AI and technology",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+  },
+  {
+   "startTime": 515.29,
+   "title": "For your business",
+   "url": "https://www.devdiscourse.com/article/international/4026573-exclusive-china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target"
+  },
+  {
+   "startTime": 573.83,
+   "title": "Outro"
+  }
+ ]
+}
